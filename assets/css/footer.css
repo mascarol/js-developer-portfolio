@@ -10,3 +10,75 @@ footer {
 footer img {
     max-width: 100px;
 }
+
+/* Tema azul claro */
+
+body {
+
+    background-color: #d6ecfa;
+
+    color: #12314d;
+
+}
+
+a {
+
+    color: #0b5fa5;
+
+}
+
+.main {
+
+    border-color: #7fb8dd;
+
+    background-color: #eaf5fd;
+
+}
+
+.main::before,
+.main::after {
+
+    display: none;
+
+}
+
+.header::after {
+
+    filter: brightness(0) opacity(.5);
+
+}
+
+.acordeon {
+
+    border-color: #7fb8dd;
+
+    background-color: #ffffff;
+
+}
+
+.acordeon.open,
+.acordeon:hover {
+
+    background-color: #bfe0f5;
+
+    border-color: #7fb8dd;
+
+}
+
+.acordeon .trigger {
+
+    color: #12314d;
+
+}
+
+.acordeon .trigger::after {
+
+    filter: brightness(0) opacity(.6);
+
+}
+
+footer img {
+
+    filter: brightness(0) opacity(.6);
+
+}
